@@ -1,0 +1,768 @@
+{
+  "name": "Unity",
+  "fullName": "Unity Environmental University",
+  "slug": "unity-cv5qg6",
+  "prefix": "unity",
+  "version": "0.15.0",
+  "updated": "2026-12-15",
+  "summary": "Design tokens and HTML/CSS components for Unity's applicant, prospect and student portals.",
+  "fonts": {
+    "googleFontsHref": "https://fonts.googleapis.com/css2?family=Lora:wght@500;600&family=Roboto:wght@400;500;600;700&display=swap",
+    "display": "Lora",
+    "sans": "Roboto"
+  },
+  "tokens": {
+    "primitives": "primitives.tokens.json",
+    "theme": {
+      "light": "theme.light.tokens.json",
+      "dark": "theme.dark.tokens.json"
+    },
+    "audiences": {
+      "applicant-student": {
+        "file": "audience.applicant-student.tokens.json",
+        "label": "Applicant/Student",
+        "aliases": [
+          "applicant",
+          "student"
+        ]
+      },
+      "prospect": "audience.prospect.tokens.json"
+    },
+    "components": "components.tokens.json"
+  },
+  "screens": [
+    {
+      "title": "Applicant to Student Portal",
+      "file": "screens/applicant-to-student.html",
+      "wireframe": "screens/applicant-to-student-wireframe.html",
+      "count": 42,
+      "audience": "applicant-student",
+      "updated": "2026-12-15",
+      "summary": "From the submitted application (including picking a new start term when the first one passes) to the Student Portal reveal: confirming your place (identity verification, transfer credits), Items for Success, commitment and registration, returning students, the Enrollment Records staff queue, and the developer build map."
+    },
+    {
+      "title": "Financial Aid",
+      "file": "screens/financial-aid.html",
+      "wireframe": "screens/financial-aid-wireframe.html",
+      "count": 48,
+      "audience": "applicant-student",
+      "updated": "2026-12-15",
+      "summary": "The applicant aid journey, funding sources (private loans, VA, Military TA), verification flags, the Student Portal aid screen, billing and payment plans, three appeal flows (dependency override, income change, higher costs), and the developer build map."
+    },
+    {
+      "title": "Student Portal",
+      "file": "screens/student-portal.html",
+      "wireframe": "screens/student-portal-wireframe.html",
+      "count": 31,
+      "audience": "applicant-student",
+      "updated": "2026-12-15",
+      "summary": "Home (with a refund tracker and Commencement), Degree Progress (choosing courses, stop-outs and leaving a term, academic standing, registration holds, pace, and a what-if for changing major), Transfer Evaluation (with a check of the courses Una read), Student Support (ADA, withdrawing, and the Official Grievance Form) and Bachelor's to graduate flows, plus the developer build map."
+    }
+  ],
+  "buildChecklist": "build-checklist.json",
+  "changelog": [
+    {
+      "version": "0.15.0",
+      "date": "2026-12-15",
+      "notes": [
+        "New Build Checklist page, under Start. It lists what the December audit of the current DE Student Portal found the design doesn't cover yet: prod pages, forms and flows with no designed screen, decisions still open (Una, the footer, hub pages), and screen pieces still to document as components. Items tick themselves when a screen or component that covers them is added, and the page shows the evidence. Today 14 of 56 are done, mostly Student Support's sections, the notification popover, settings and withdrawal. Use the All, To do and Done buttons to filter."
+      ]
+    },
+    {
+      "version": "0.14.1",
+      "date": "2026-12-15",
+      "notes": [
+        "Financial Aid: prototype controls that change the whole screen now sit above the page, outside the portal frame, on F1, B1, P6, P7, P9, P10, P11, C8, C10, SA6, SA7, CA6 and CA7 (P5 already did). Controls tied to one card or spot stay in place: the loan-change review switch on B1, the plan frequency and set-up date on P6, the payment method on P7, the SAI switch on SA1, and the program level on A3."
+      ]
+    },
+    {
+      "version": "0.14.0",
+      "date": "2026-12-15",
+      "notes": [
+        "Financial Aid, Billing (P5): designed out as the Billing page of the fully revealed student portal. What you owe this term with Pay in full and Split It, next to the key dates; Ways to Pay; How We Got to This Number; Account Activity with the running balance; Statements and Tax Forms (monthly statements, 1098-T); Your Account (who can see it, payment method, where refunds go, payment plan); and Questions About Your Bill. Every aid situation still works, with the earlier-term balance and stop-out notices.",
+        "Financial Aid, Billing: the prototype controls moved above the page, outside the portal frame, as on the Student Portal.",
+        "Fix: Financial Aid and Applicant to Student portal screens now always use the wide stage. On the narrower one, the header navigation and the sidebar were hidden as if on a phone."
+      ]
+    },
+    {
+      "version": "0.13.1",
+      "date": "2026-12-15",
+      "notes": [
+        "Student Portal, Student Support: Alerts now come first, above My Goals. Care Plans stay in the main column, under My Goals."
+      ]
+    },
+    {
+      "version": "0.13.0",
+      "date": "2026-12-15",
+      "notes": [
+        "Student Portal: the sidebar is on every portal screen and starts minimized. Minimize sidebar has an icon. Minimized, the sidebar is a column of icons (Profile, Calendar, Advisor, Documents): each one shows just that card beside the column, and Expand at the top opens the full sidebar.",
+        "Student Portal, Student Support: Alerts and Care Plans moved from the sidebar into the main column, side by side under My Goals, so the sidebar is the same everywhere.",
+        "Applicant to Student and Financial Aid: screens a current student reaches now use the Student Portal header (logo, navigation, notifications, account) and the same minimized sidebar. Screens early in the student lifecycle (applying, admitted, confirming a place, registering, returning) show the Unity header with the navigation links and icons left out; their step bars stay. Staff (Salesforce) screens are unchanged.",
+        "Icons: Expand sidebar, Minimize sidebar, Profile, Advisor, Documents and Close were added to the Icons list; Calendar now also marks the sidebar's Calendar."
+      ]
+    },
+    {
+      "version": "0.12.1",
+      "date": "2026-12-15",
+      "notes": [
+        "Student Portal, Current Course card: Things You Should Know and Course Materials now follow the Next Course card's pattern: an icon, an Initial Caps label, a count or short summary in the heading, and the same content layout when opened.",
+        "Student Portal, Current Course card: the warning about days left to stay enrolled is now a Needs You callout instead of an error callout, in both the bachelor's and graduate versions."
+      ]
+    },
+    {
+      "version": "0.12.0",
+      "date": "2026-12-15",
+      "notes": [
+        "New: an Icons list under Foundations. It names each Lucide icon Unity uses, what it's for and where, and copies its SVG with one click. It starts with the icons from the Student Support design: goals, assessments, mental health, crisis, call, text, wellness, accommodations, alert, care plan, dates, added, included, add, external link and go, plus the notification and account icons in the portal header.",
+        "Two icons were added so every Student Support section has one: Withdraw (door open) and Concern (message with a warning).",
+        "Student Portal, Student Support: section headings, crisis lines, dates, the services every student gets, and links that leave Unity now show these icons in the designed screens. The wireframes are unchanged apart from small text markers the icons replace."
+      ]
+    },
+    {
+      "version": "0.11.0",
+      "date": "2026-12-15",
+      "notes": [
+        "Student Portal, Student Support: new layout. The main column runs My Goals, Assessments, Mental Health & Crisis Support, Disability & ADA Accommodations (renamed from Accessibility and ADA Services), Withdrawing From a Course or From Unity, then Concerns and Complaints. The right rail starts with Alerts and Care Plans. Every section uses the regular content card, without the green stroke on the left.",
+        "Designed screens: the inside of the app (the portal and each screen card) now uses the page color, so white content cards stand out on it, in the Student Portal, Applicant to Student and Financial Aid screens. Nothing to update in the components."
+      ]
+    },
+    {
+      "version": "0.10.1",
+      "date": "2026-12-15",
+      "notes": [
+        "Student Portal: the Program progress bar on Degree Progress (and the degree audit) is now in Unity green. Unity courses are solid Unity green, transfer credit a contrasting green, Credit for Prior Learning green dots, in progress and registered a fine green hatch, planned a dashed green outline and still to plan empty, with a thin gap between parts. The patterns differ as well as the shades, so the parts can be told apart without color."
+      ]
+    },
+    {
+      "version": "0.10.0",
+      "date": "2026-12-15",
+      "notes": [
+        "Callout: the icon in each callout's tag now sits inside a thin circle.",
+        "Toast: the colored stroke moved from the left edge to the top, and toasts now pop in with a small snap back into place. With reduced motion turned on, they simply appear.",
+        "Tag: the accent tag (the one tag that matters most) now has a thin accent-color stroke around the pill.",
+        "Progress: progress tracks now have a thin light gray stroke, a step darker than the track. The bar keeps its height.",
+        "Document list: the file type pill now has a thin stroke in a slightly darker shade of the pill color.",
+        "Portal header: in the designed screens the header now stays at the top as you scroll. It shows the full lockup at the very top and switches to the logomark once you scroll down. To match it in a product, add the class is-scrolled to the header once the page is scrolled; the Portal header entry shows how.",
+        "Versions: only the latest five versions are listed; older ones are under Older versions. A Files link in the Changelog opens the right one.",
+        "Nothing to update for the other changes: re-linking the new version applies them, and the component markup is unchanged."
+      ]
+    },
+    {
+      "version": "0.9.0",
+      "date": "2026-12-15",
+      "notes": [
+        "Stepper: new step-change animation. Add just-done to the step the person just finished and just-on to the step they move to: a ring draws around the finished step, its check grows, springs back and turns green as the circle fills, then the next step pops into its active color. It plays once when the classes are added; people who turn off motion see the end state at once. Works for both the vertical and horizontal steppers. Press Replay on the Stepper to see it.",
+        "New token: motion easing spring, for the overshoot-and-settle movement.",
+        "Nothing to update: steppers without the two new classes look and behave as before."
+      ]
+    },
+    {
+      "version": "0.8.31",
+      "date": "2026-12-14",
+      "notes": [
+        "Financial Aid: the Financial Aid screen (B1) now uses the simplified layout (a summary first, loan changes in their own step, reference sections collapsed). The switch between the current and simplified layouts is gone.",
+        "Nothing to update."
+      ]
+    },
+    {
+      "version": "0.8.30",
+      "date": "2026-12-14",
+      "notes": [
+        "Build maps: the preference type tag in All communications was hard to read in light and dark themes (it picked up a grey fill meant for something else). It now shows as regular text in an outline, at full contrast in both themes.",
+        "Nothing to update."
+      ]
+    },
+    {
+      "version": "0.8.29",
+      "date": "2026-12-14",
+      "notes": [
+        "Student Portal build map: All communications now includes university news and events (the announcement banner, a weekly events roundup and event reminders by text with consent) and research surveys (the Home survey strip and an optional email invitation). The bell’s Notification settings link opens Preferences.",
+        "Nothing to update."
+      ]
+    },
+    {
+      "version": "0.8.28",
+      "date": "2026-12-14",
+      "notes": [
+        "Build maps: every message in All communications now shows its preference type, the row on the Student Portal Preferences page that decides how it is sent, with a filter by type and a Preference type column in Copy for tickets. Applicant messages use a new Application and getting started type.",
+        "Four financial aid and document messages that were portal-only now also go by email (confirm your loans, aid paid to your bill, refund being processed, document accepted), so every message of a type that requires email sends one.",
+        "Nothing to update."
+      ]
+    },
+    {
+      "version": "0.8.27",
+      "date": "2026-12-14",
+      "notes": [
+        "Student Portal: new Account screen (Unity Account, password, two-step verification, the old applicant login, and where you are signed in, with sign out everywhere else) and Settings screen (time zone, week start, a calendar subscription link, language, theme, text size and accessibility options). Both open from the account menu and the tabs on Profile and Preferences.",
+        "Nothing to update."
+      ]
+    },
+    {
+      "version": "0.8.26",
+      "date": "2026-12-14",
+      "notes": [
+        "Student Portal: the initials in the header open an account menu (Profile, Account, Preferences, Settings, Sign out). New Profile screen: view and edit name, pronouns, contact details and emergency contact, plus a way to add how to say your first and last name (a phonetic spelling, a short recording, or both).",
+        "Student Portal: new Communication Preferences screen. Students choose, for each type of message, whether it comes in the portal, by email, by text or by app push. In-portal notifications and toasts are always on, and financial aid always comes by email (and by push once the student has the app). Email is always the floor: a student can get texts or push for a type only while its email is on.",
+        "Nothing to update."
+      ]
+    },
+    {
+      "version": "0.8.25",
+      "date": "2026-12-14",
+      "notes": [
+        "Build maps: All communications now matches the Application Email Strategy. The new first emails, texts, acceptance-letter button and reminders are listed as proposed, each tagged Phase 1, 2 or 3 from the rollout, with a Phase filter and the phase in Copy for tickets.",
+        "Applicant to Student: one reminder sequence counted from submission (day 1 to 14, stopping at registration) replaces the single pick-up-where-you-left-off email. Graduate applicants who earned their bachelor’s at Unity are auto-admitted.",
+        "Nothing to update."
+      ]
+    },
+    {
+      "version": "0.8.24",
+      "date": "2026-12-14",
+      "notes": [
+        "Applicant to Student Portal, Financial Aid and Student Portal: every heading now uses Initial Caps (\"Confirm Your Place\", \"Before You Register\"), with small words such as a, and, of, to and for kept lowercase unless they come first or last. Headings that change with the student's situation follow the same rule. The Typography section now spells out the rule. If you copied heading text from these screens, re-copy it; nothing else to update."
+      ]
+    },
+    {
+      "version": "0.8.23",
+      "date": "2026-12-11",
+      "notes": [
+        "Student Portal: Credit for Prior Learning is now wireframed (CP1–CP6 under Degree Progress), with the copy from the reviewed design word for word. It covers your CPL portfolios, Before You Begin, the three steps (course, upload documents, review and submit with the Academic Honor Code), and Portfolio Submitted with Pay Now or Pay Later. Statuses use plain names: Payment needed, More information needed, Waiting for a reviewer, In review, Credit awarded, Not awarded and Expired. A Program control switches the copy that differs for bachelor's, graduate and Career Edge. The few additions that aren't in the design are marked as placeholders. Nothing to update."
+      ]
+    },
+    {
+      "version": "0.8.22",
+      "date": "2026-12-11",
+      "notes": [
+        "Degree Progress, “What if I changed my major?”: students can now search Unity’s bachelor’s programs by name or subject and tick a checkbox to compare up to 3 side by side with their current major. The list sorts by most credits that count or A–Z, and each compared program has a Remove link and a Request this change button. Nothing to update."
+      ]
+    },
+    {
+      "version": "0.8.21",
+      "date": "2026-12-11",
+      "notes": [
+        "Degree Progress: selecting a term no longer scrolls the page, whether you click the term, a course in it, \"+N more terms\", or a choice in the sidebar. Picking a shorter term no longer pulls the page up either. Nothing to update."
+      ]
+    },
+    {
+      "version": "0.8.20",
+      "date": "2026-12-11",
+      "notes": [
+        "Degree Progress: course switching now depends on the requirement type.",
+        "Courses the student chooses (Choose 1, Choose for N credits, electives) end with a \"Your choice\" strip: how many options, until when it can change, and one button (Choose a different course, or Swap from my list). Swaps stay within the same requirement, and prerequisites are checked first.",
+        "Required courses have no swap button, only a quiet \"What if I don't want this course?\". It explains the course is required and offers a meeting with an advisor (for substitutions), Compare another major (bachelor's) and stopping out.",
+        "Nothing to update."
+      ]
+    },
+    {
+      "version": "0.8.19",
+      "date": "2026-12-11",
+      "notes": [
+        "Degree Progress: the Requirements sidebar is now \"Choices in your plan\". The core buckets are gone.",
+        "Required courses are set and placed for students, so they're in the timeline and the degree audit rather than the sidebar. The sidebar lists only requirements with a choice: Choose 1 (your pick, Picked for you with Review my pick, or Needs your choice), Choose courses for N credits (credits picked and your list), and General electives as a running total (done, planned, to choose).",
+        "Anything that needs the student comes first, with a count at the top. Finished choices fold into a Done list. The footer links to the degree audit.",
+        "Nothing to update."
+      ]
+    },
+    {
+      "version": "0.8.18",
+      "date": "2026-12-11",
+      "notes": [
+        "Degree Progress: a new Program progress bar for the whole degree, in separate segments: Unity courses, transfer credit and Credit for Prior Learning (each with its maximum), in progress and registered, planned, and still to plan. Pending transfer credit (unofficial estimate) and CPL under review show under the bar and aren't counted yet.",
+        "Degree Progress: the Credit from other learning boxes in the sidebar and at the bottom are gone, since the bar now shows that.",
+        "New DP11 Degree audit: the drill-down from \"See my degree audit\" and the Registrar's official document. Requirements are listed in sequence order, each with its type, credits complete and every course's status, term and grade. You can filter by All, Still to do or Complete.",
+        "Degree audit snapshot: an Official mark with the date and time. Download saves a timestamped copy to My Documents, Share gives a link to that snapshot, and earlier snapshots are listed.",
+        "Degree Progress layout: the terms timeline now spans the full width. Under it, Requirements (25%) sits beside the selected term's details (75%).",
+        "Nothing to update."
+      ]
+    },
+    {
+      "version": "0.8.17",
+      "date": "2026-12-11",
+      "notes": [
+        "Degree Progress (from the 11 Dec reviews with Doreen and Percy):",
+        "Probation copy: a B or better for graduate programs, a C or better otherwise, until you're back in good standing. GPA below 2.0 now says \"so you can get back on track\".",
+        "Academic progress review markers on the timeline: every 4 terms for bachelor's and Career Edge, twice a year for graduate programs. They're information, not buttons.",
+        "New Conduct hold (academic integrity, code of conduct). It works like the other holds.",
+        "Suspension appeal states: Start appeal shows only before an appeal exists. In review, not approved, and approved but sitting out a term each have their own message.",
+        "Stop out: no longer says a term's courses move to the next term. The form asks whether you plan to enroll next term. You can stop out of a term your advisor locked, and your advisor is told.",
+        "\"What if I changed my major?\" is now a card next to Transfer Evaluation and Credit for Prior Learning, worded for why a student might be looking.",
+        "Nothing to update."
+      ]
+    },
+    {
+      "version": "0.8.16",
+      "date": "2026-12-11",
+      "notes": [
+        "Degree Progress: each group in the Requirements panel (the cores and General Electives) has a chevron next to its count, so it's clear it opens. The chevron flips when the group is open, and the row highlights on hover. Nothing to update."
+      ]
+    },
+    {
+      "version": "0.8.15",
+      "date": "2026-12-11",
+      "notes": [
+        "Degree Progress: the pace bar is now a \"Change pace\" link on the right. Clicking it opens the pace picker; it stays open while you preview, and on the Pace screen (DP8).",
+        "Degree Progress: the term description, like \"a course and a lab a term, year-round\", moved from the bar into the preview as \"Each term\".",
+        "Degree Progress: at 4 (or 7) credits a term the preview says it's an average. 1-credit courses are limited, so some terms have two 3-credit courses instead.",
+        "Nothing to update."
+      ]
+    },
+    {
+      "version": "0.8.14",
+      "date": "2026-12-11",
+      "notes": [
+        "Degree Progress: the requirements panel stays in view while you scroll.",
+        "Degree Progress: the term details show credits and time together, like \"3 credits / about 27 hours a week\". The credit bar is gone.",
+        "Degree Progress: choosing a term no longer scrolls the page. The selected term and its details are linked: a caret under the term, a notch on the details, and matching borders.",
+        "Degree Progress: the \"Stop out of a term\" button above the timeline is gone. Each term still has its own stop out link.",
+        "Degree Progress: previewing a new pace opens right under the pace picker and pushes the term details down, without scrolling the page. Applying it shrinks the preview to the confirmation, which you can dismiss.",
+        "Nothing to update."
+      ]
+    },
+    {
+      "version": "0.8.13",
+      "date": "2026-12-11",
+      "notes": [
+        "Degree Progress: the selected term, where students pick courses, now sits right under the terms timeline, beside the requirements panel, instead of below both. On narrow screens it still stacks under the timeline. Nothing to update."
+      ]
+    },
+    {
+      "version": "0.8.12",
+      "date": "2026-12-11",
+      "notes": [
+        "Degree Progress: the stop out dialog (and the other Degree Progress dialogs) no longer slip below the page after you pick an option; the page grows so you can always scroll to the buttons. Nothing to update."
+      ]
+    },
+    {
+      "version": "0.8.11",
+      "date": "2026-12-11",
+      "notes": [
+        "Degree Progress: stop-outs no longer need approval. Students can stop out of a term themselves up to 3 times; the 4th is set up with their advisor. The dialog shows the limit (7 terms in a row, 5 for graduate programs), and a stop-out can be undone until the term locks. There's a Stop out of a term button on the page itself.",
+        "Degree Progress: the current term explains how to leave it. Before add/drop ends, it's a stop-out in the portal; after, it's a withdrawal through the advisor. Student Support has a new Withdrawing panel above Concerns and complaints.",
+        "Degree Progress shows academic standing: warning, probation (also in the Home notifications) and GPA below 2.0, each with Book a meeting. The timeline has a thin academic progress review card. A suspension hold's button now reads Start appeal.",
+        "Pace: students on warning or probation, or below a 2.0 GPA, can preview a new pace but not apply it, and their advisor is notified. New students can speed up after 3 terms at their current pace. Advisor-locked terms only offer Book a meeting.",
+        "Choosing courses: buttons say where they go (Choose a course, Edit my elective list), and when several choices are waiting, Make my choices takes the student through them one at a time and back to their term. Nothing to update."
+      ]
+    },
+    {
+      "version": "0.8.10",
+      "date": "2026-12-10",
+      "notes": [
+        "Applicant to Student: the screen for a returning applicant with an open application for the same program no longer has the note about applying for a different program, since those students never see it. Nothing to update."
+      ]
+    },
+    {
+      "version": "0.8.9",
+      "date": "2026-12-10",
+      "notes": [
+        "Applicant to Student: when a returning applicant already has an open application for the same program, Continue now goes to Application submitted, whichever application they keep. Nothing to update."
+      ]
+    },
+    {
+      "version": "0.8.8",
+      "date": "2026-12-10",
+      "notes": [
+        "The Official Grievance Form now uses a 60-day window for submitting a complaint, instead of 45 days, in the form, its warning and its acknowledgment. Nothing to update."
+      ]
+    },
+    {
+      "version": "0.8.7",
+      "date": "2026-12-10",
+      "notes": [
+        "Student Portal has an Official Grievance Form: Student Support links to it with the grievance policy, and four new screens cover who you are and what the concern is, what happened, review and sign with a typed name, and the case status with messages, a determination and the appeal window.",
+        "Transfer Evaluation has a new step where students check the courses Una read from their transcript, fix or add any, and confirm with their typed name. My evaluations also lists earlier estimates.",
+        "Commencement on Student Portal Home now says “participate in person”, offers 4 tickets (you and 3 guests) with a waitlist for more, gives at-home students watching instructions and a digital swag bag, and shows what happens if a student is removed from eligibility. Apply to graduate by 30 March to be named in the program.",
+        "The refund tracker shows when aid can't be paid until Financial Aid has the student's documents. “Refund” stays on Student Portal and “excess loan funding” stays in Financial Aid literacy content; both are settled.",
+        "Applicant to Student: Google Drive is gone as an upload option, students can give a permanent address separate from their mailing address, and a new screen asks students whose start term has passed to pick a new one within 30 days.",
+        "Across the Unity wireframes, buttons with a screen behind them now open it, including links between the Student Portal, Applicant to Student and Financial Aid files. Buttons not drawn yet are marked for later. The All communications view tags each message transactional or marketing and flags ones that could move to push later. Nothing to update."
+      ]
+    },
+    {
+      "version": "0.8.6",
+      "date": "2026-12-09",
+      "notes": [
+        "Student Portal Home has a refund tracker. From the second week of the term it shows how much is coming back to the student, where it is (aid paid, refund worked out, sent, arrived), and when to expect it by direct deposit or check. It also appears in the notification bell, and it goes away a few days after the refund arrives.",
+        "Financial Aid screens about disbursement and what you owe now point students to the refund tracker. Student Portal says “refund” where Financial Aid says “excess loan funding”; the two need to settle on one term.",
+        "Every build map now lists the messages each trigger sends students: in-app, push, email and SMS. A new All communications view collects them in one table you can filter by channel and copy for tickets. Messages no screen names yet are marked Proposed for review. Nothing to update."
+      ]
+    },
+    {
+      "version": "0.8.5",
+      "date": "2026-12-09",
+      "notes": [
+        "Links from the Applicant to Student Portal and Financial Aid screens now reach the new Student Portal screens TR1 and TR2. Nothing to update."
+      ]
+    },
+    {
+      "version": "0.8.4",
+      "date": "2026-12-08",
+      "notes": [
+        "Screens now come first on this page, right under the introduction.",
+        "Designed screens open with design notes hidden, so the screens read as the product would. Use the Design notes button to show them. Nothing to update."
+      ]
+    },
+    {
+      "version": "0.8.3",
+      "date": "2026-12-04",
+      "notes": [
+        "Student Portal screens: the Commencement card is one card for every eligible student. The livestream link goes to everyone, regalia is offered to everyone (optional at home), and a new state shows eligibility in review before regalia and the RSVP open. Nothing to update.",
+        "Student Portal screens: two new Degree Progress screens, a registration hold (what it means, what to do, who to contact) and What if I changed my major?. Degree Progress also shows holds, terms whose schedule isn't published yet, locked last-offering courses and advisor-locked terms, prerequisite warnings, default picks to review, the academic progress review cadence, and the Bachelor's credit rules (4 credits on your own, 5 or 6 with an advisor). Stop outs now say what to consider first. Nothing to update."
+      ]
+    },
+    {
+      "version": "0.8.2",
+      "date": "2026-12-02",
+      "notes": [
+        "Applicant to Student Portal and Financial Aid screens have a new Bachelor's / Graduate switch at the top, so you can see what a graduate applicant or student sees: graduate costs and billing, loans-only aid, a Submitted status before review, the graduate time commitment, and an optional second course. Nothing to update.",
+        "Student Portal screens: the graduate student home, graduate terms in Degree Progress, a second-course request for graduate students, and an updated grad application for Unity bachelor's students. Nothing to update."
+      ]
+    },
+    {
+      "version": "0.8.1",
+      "date": "2026-12-02",
+      "notes": [
+        "Financial Aid screens: the income and higher-cost appeals are updated after the review with Financial Aid. The income appeal applies when the Student Aid Index is above −1,500, and one document is enough to start a review. The higher-cost appeal says \"medical-related costs\" and \"additional loan funding\", asks for one document for each cost, and the review screen flags costs that have no document. Nothing to update.",
+        "Student Portal screens: \"Plan how you'll pay\" now opens the current Financial Aid wireframes. Nothing to update."
+      ]
+    },
+    {
+      "version": "0.8.0",
+      "date": "2026-12-02",
+      "notes": [
+        "New components: Icon (Lucide line icons), Tag, Photo card and Bottom tab bar. Nothing else changes, so there's nothing to update."
+      ]
+    },
+    {
+      "version": "0.7.4",
+      "date": "2026-12-01",
+      "notes": [
+        "In the designed screens, references to other screens in the same set (\"see S3\", \"(DP5, DP6)\") are now links too. Nothing to update."
+      ]
+    },
+    {
+      "version": "0.7.3",
+      "date": "2026-12-01",
+      "notes": [
+        "The three sets of designed screens now link to each other: references like \"Financial Aid file B1\" or \"Student Portal DP4\" open that screen in the other set.",
+        "Every screen has its own address (for example financial-aid.html#B1), so you can link straight to it. Nothing to update."
+      ]
+    },
+    {
+      "version": "0.7.2",
+      "date": "2026-12-01",
+      "notes": [
+        "Two more wireframe sets are now shown in the Unity design system: Applicant to Student Portal (41 screens) and Financial Aid (48 screens). Find them under Screens. Nothing to update."
+      ]
+    },
+    {
+      "version": "0.7.1",
+      "date": "2026-12-01",
+      "notes": [
+        "Behind-the-scenes changes so the components can be shared with other design systems. Nothing looks different, so there's nothing to update."
+      ]
+    },
+    {
+      "version": "0.7.0",
+      "date": "2026-12-01",
+      "notes": [
+        "Applicant and Student are now one audience, Applicant/Student, since they always looked the same. Use data-audience=\"applicant-student\".",
+        "data-audience=\"applicant\" and \"student\" still work for now but are deprecated; switch to \"applicant-student\" when you next update. Nothing looks different."
+      ]
+    },
+    {
+      "version": "0.6.1",
+      "date": "2026-12-01",
+      "notes": [
+        "Student Portal screens: the Home announcement's tag now reads Announcement, replacing the separate label inside the box. Nothing to update."
+      ]
+    },
+    {
+      "version": "0.6.0",
+      "date": "2026-12-01",
+      "notes": [
+        "Callouts have a new look: a tag over the top edge names the type (Info, Success, Warning, Error or Note), with a colored outline and tinted background. Existing callout markup picks this up without changes; leave a little space above each callout for the tag.",
+        "New, optional: set data-label on a callout to change the tag text (for example data-label=\"Needs you\"), and put action links in a callout-actions row under the text. See Callout for the markup.",
+        "Links inside callouts use a new color that stays readable on every tint in dark mode.",
+        "If your links are pinned to v0.5.0, nothing changes until you update the version number."
+      ]
+    },
+    {
+      "version": "0.5.0",
+      "date": "2026-11-30",
+      "notes": [
+        "Pinned versions: every release now has its own links that never change. The setup links on Getting started point at this version; change the number in the links to upgrade when you're ready.",
+        "Downloads lists every version with its files. Nothing else changed, so there's nothing to update."
+      ]
+    },
+    {
+      "version": "0.4.0",
+      "date": "2026-11-30",
+      "notes": [
+        "Behind-the-scenes cleanup of how the tokens are stored. Every color and value is the same as 0.3.0, so nothing to update.",
+        "Download zip: the tokens folder now holds plain W3C design-token JSON (it previously held Figma exports)."
+      ]
+    },
+    {
+      "version": "0.3.0",
+      "date": "2026-11-30",
+      "notes": [
+        "Proposed fixes for the remaining audit findings: Semantic duplicates removed (only container radius and heading type stay audience-specific), Theme stepper duplicates removed, conflicting surface/muted and surface/input resolved to Theme.",
+        "Indigo and violet colors replaced with brand and forest neutrals; the slate gray folded into cool; semi-transparent status surfaces made opaque.",
+        "Every Theme color now links to a primitive (27 new primitives). Component Light and Dark modes are now identical.",
+        "line-height/normal 30 -> 1.5. Letter spacing confirmed as percent of font size."
+      ]
+    },
+    {
+      "version": "0.2.0",
+      "date": "2026-11-30",
+      "notes": [
+        "Logos: full lockup (white and green) and logomark, used in the docs header, favicon and designed screens; downloadable.",
+        "Contrast fixes applied as proposed Figma updates (tokens/overrides.json): category tag text, text/subtle, dark link color, input borders, and component tokens that used text/muted for readable text.",
+        "New tokens: action/primary, action/primary-hover, action/on-primary."
+      ]
+    },
+    {
+      "version": "0.1.0",
+      "date": "2026-11-30",
+      "notes": [
+        "First release from the Figma variable exports: Primitives, Theme (Light, Dark), Semantic (Applicant, Prospect, Student) and Component (Light, Dark).",
+        "HTML + CSS component library, built from the class names in the Student Portal wireframes.",
+        "Student Portal wireframes (20 screens) shown in the Unity design system."
+      ]
+    }
+  ],
+  "logos": [
+    {
+      "file": "assets/unity-lockup-white-green.svg",
+      "name": "Full lockup, white and green",
+      "use": "Dark backgrounds only (chrome, dark mode). Includes clear space."
+    },
+    {
+      "file": "assets/unity-lockup-white-green-tight.svg",
+      "name": "Full lockup, cropped",
+      "use": "Same artwork cropped to the edges, for headers where clear space comes from padding."
+    },
+    {
+      "file": "assets/unity-logomark.svg",
+      "name": "Logomark (U tree, circle)",
+      "use": "Favicons, avatars, app icons, and small spaces. Works on light and dark."
+    }
+  ],
+  "header": {
+    "logo": "assets/unity-lockup-white-green-tight.svg",
+    "mark": "assets/unity-logomark.svg",
+    "markOnScroll": true
+  },
+  "docs": {
+    "hero": "linear-gradient(135deg, var(--p-color-brand-gradient-dark-1), var(--p-color-brand-gradient-dark-2) 60%, var(--p-color-brand-600))",
+    "headingCase": "initial-caps"
+  },
+  "designedScreens": {
+    "appBackground": "page"
+  },
+  "iconSet": [
+    {
+      "icon": "target",
+      "name": "Goals",
+      "use": "My Goals"
+    },
+    {
+      "icon": "clipboard-list",
+      "name": "Assessments",
+      "use": "Assessments and surveys"
+    },
+    {
+      "icon": "heart-handshake",
+      "name": "Mental health",
+      "use": "Mental Health & Crisis Support"
+    },
+    {
+      "icon": "life-buoy",
+      "name": "Crisis",
+      "use": "Crisis Resources"
+    },
+    {
+      "icon": "phone",
+      "name": "Call",
+      "use": "A crisis line to call (988)"
+    },
+    {
+      "icon": "message-square",
+      "name": "Text",
+      "use": "A crisis line to text"
+    },
+    {
+      "icon": "heart-pulse",
+      "name": "Wellness",
+      "use": "Counseling and wellness services (Uwill)"
+    },
+    {
+      "icon": "shield",
+      "name": "Accommodations",
+      "use": "Disability & ADA Accommodations and open cases"
+    },
+    {
+      "icon": "triangle-alert",
+      "name": "Alert",
+      "use": "Alerts"
+    },
+    {
+      "icon": "hand-heart",
+      "name": "Care plan",
+      "use": "Care Plans"
+    },
+    {
+      "icon": "door-open",
+      "name": "Withdraw",
+      "use": "Withdrawing from a course or from Unity"
+    },
+    {
+      "icon": "message-square-warning",
+      "name": "Concern",
+      "use": "Concerns and complaints"
+    },
+    {
+      "icon": "calendar",
+      "name": "Date",
+      "use": "Start and due dates; Calendar in the sidebar"
+    },
+    {
+      "icon": "circle-dot",
+      "name": "Target date",
+      "use": "A goal's target date"
+    },
+    {
+      "icon": "clock",
+      "name": "Added",
+      "use": "When something was added"
+    },
+    {
+      "icon": "circle-check",
+      "name": "Included",
+      "use": "Services every student gets"
+    },
+    {
+      "icon": "plus",
+      "name": "Add",
+      "use": "New goal and other add actions"
+    },
+    {
+      "icon": "external-link",
+      "name": "External link",
+      "use": "Links that open another site or a policy document"
+    },
+    {
+      "icon": "chevron-right",
+      "name": "Go",
+      "use": "Take a survey, see more"
+    },
+    {
+      "icon": "bell",
+      "name": "Notifications",
+      "use": "Portal header"
+    },
+    {
+      "icon": "user",
+      "name": "Account",
+      "use": "Portal header"
+    },
+    {
+      "icon": "panel-right-open",
+      "name": "Expand sidebar",
+      "use": "Top of the minimized sidebar: opens it in full"
+    },
+    {
+      "icon": "panel-right-close",
+      "name": "Minimize sidebar",
+      "use": "Minimize sidebar, above the full sidebar"
+    },
+    {
+      "icon": "user-round",
+      "name": "Profile",
+      "use": "Sidebar: Profile card"
+    },
+    {
+      "icon": "contact",
+      "name": "Advisor",
+      "use": "Sidebar: Your Advisor card"
+    },
+    {
+      "icon": "file-text",
+      "name": "Documents",
+      "use": "Sidebar: My Documents card"
+    },
+    {
+      "icon": "x",
+      "name": "Close",
+      "use": "Closes a sidebar card opened from the minimized sidebar"
+    }
+  ],
+  "enhance": {
+    "icons": [
+      {
+        "selector": ".ssx .sbox-h > h4",
+        "match": "startsWith",
+        "class": "title-icon",
+        "map": {
+          "My Goals": "target",
+          "Assessments": "clipboard-list",
+          "Mental Health": "heart-handshake",
+          "Disability": "shield",
+          "My Open Cases": "shield",
+          "Withdrawing": "door-open",
+          "Concerns": "message-square-warning",
+          "Alerts": "triangle-alert",
+          "Care Plans": "hand-heart"
+        }
+      },
+      {
+        "selector": ".ssx .callout > h4",
+        "match": "exact",
+        "class": "title-icon",
+        "map": {
+          "Crisis Resources": "life-buoy"
+        }
+      },
+      {
+        "selector": ".ssx .ss-item > b",
+        "match": "exact",
+        "class": "title-icon",
+        "map": {
+          "Suicide & Crisis Lifeline": "phone",
+          "Crisis Text Line": "message-square",
+          "Uwill Mental Health & Wellness": "heart-pulse"
+        }
+      },
+      {
+        "selector": ".ssx .ss-meta > span, .ssx span.ss-meta",
+        "match": "startsWith",
+        "map": {
+          "Start:": "calendar",
+          "Target:": "circle-dot",
+          "Due": "calendar",
+          "Added": "clock"
+        }
+      },
+      {
+        "selector": ".ssx .chk3 > span",
+        "match": "startsWith",
+        "map": {
+          "Free": "circle-check",
+          "Professional": "circle-check"
+        }
+      },
+      {
+        "selector": ".ssx button",
+        "match": "startsWith",
+        "into": "i",
+        "map": {
+          "+ New goal": "plus",
+          "Take survey": "chevron-right",
+          "Get support": "external-link",
+          "Find treatment": "external-link",
+          "Read the accommodations policy": "external-link",
+          "Read the grievance policy": "external-link"
+        }
+      }
+    ]
+  }
+}

@@ -1,0 +1,229 @@
+{
+  "name": "Unity Explore",
+  "fullName": "Unity Explore",
+  "slug": "unity-explore-stjotu",
+  "prefix": "unity-explore",
+  "version": "0.2.1",
+  "updated": "2026-12-15",
+  "summary": "Design system for Unity's Prospect Portal and Laika: Unity branding at the core, with electric-lime accents and a dark-first look.",
+  "fonts": {
+    "googleFontsHref": "https://fonts.googleapis.com/css2?family=Lora:wght@500;600&family=Roboto:wght@400;500;600;700&display=swap",
+    "display": "Lora",
+    "sans": "Roboto"
+  },
+  "tokens": {
+    "primitives": "primitives.tokens.json",
+    "defaultTheme": "dark",
+    "theme": {
+      "light": {
+        "file": "theme.light.tokens.json",
+        "label": "Light"
+      },
+      "dark": {
+        "file": "theme.dark.tokens.json",
+        "label": "Dark"
+      }
+    },
+    "components": "components.tokens.json"
+  },
+  "logos": [
+    {
+      "file": "assets/unity-lockup-white-green.svg",
+      "name": "Full lockup, white and green",
+      "use": "Dark backgrounds only (chrome, dark mode). Includes clear space."
+    },
+    {
+      "file": "assets/unity-lockup-white-green-tight.svg",
+      "name": "Full lockup, cropped",
+      "use": "Same artwork cropped to the edges, for headers where clear space comes from padding."
+    },
+    {
+      "file": "assets/unity-logomark.svg",
+      "name": "Logomark (U tree, circle)",
+      "use": "Favicons, avatars, app icons, and small spaces. Works on light and dark."
+    }
+  ],
+  "header": {
+    "logo": "assets/unity-lockup-white-green-tight.svg",
+    "mark": "assets/unity-logomark.svg"
+  },
+  "docs": {
+    "hero": "radial-gradient(120% 140% at 100% 0%, color-mix(in srgb, var(--ds-accent-base) 26%, transparent), transparent 55%), linear-gradient(135deg, var(--ds-surface-deep), var(--ds-surface-chrome))",
+    "headingCase": "initial-caps"
+  },
+  "screens": [
+    {
+      "title": "Prospect Portal",
+      "file": "screens/prospect-portal.html",
+      "wireframe": "screens/prospect-portal-wireframe.html",
+      "count": 50,
+      "audience": "",
+      "updated": "2026-12-14",
+      "summary": "Prospect and learner app, mobile first: onboarding and the personality reveal, Home, Explore (courses, programs, careers), Skill Tree, the course player, The Lab, profile, the Una assistant, and proposed journeys."
+    },
+    {
+      "title": "Laika",
+      "file": "screens/laika.html",
+      "wireframe": "screens/laika-wireframe.html",
+      "count": 29,
+      "audience": "",
+      "updated": "2026-12-14",
+      "summary": "Course design for faculty: course settings and anchors, the course map, building modules and sections, assignments and quizzes, AI suggestions and an AI test student, review and publish, plus the learner views. The example course is EVPC 100 Ecoliteracy, brought in from its Canvas export."
+    }
+  ],
+  "changelog": [
+    {
+      "version": "0.2.1",
+      "date": "2026-12-15",
+      "notes": [
+        "Nothing looks different. The shared components gained optional settings that other systems use (a circle around callout icons, a top stroke and pop-in for toasts, outlines for accent tags, progress tracks and file type pills, and a header that switches to the logomark on scroll). They are off here, so there is nothing to update.",
+        "Versions: only the latest five versions are listed; older ones are under Older versions."
+      ]
+    },
+    {
+      "version": "0.2.0",
+      "date": "2026-12-15",
+      "notes": [
+        "Stepper: new step-change animation. Add just-done to the step the person just finished and just-on to the step they move to: a ring draws around the finished step, its check grows, springs back and turns green as the circle fills, then the next step pops into its active color. It plays once when the classes are added; people who turn off motion see the end state at once. Works for both the vertical and horizontal steppers. Press Replay on the Stepper to see it.",
+        "New token: motion easing spring, for the overshoot-and-settle movement.",
+        "Nothing to update: steppers without the two new classes look and behave as before."
+      ]
+    },
+    {
+      "version": "0.1.8",
+      "date": "2026-12-14",
+      "notes": [
+        "Prospect Portal and Laika: every heading now uses Initial Caps (\"Your Journey Starts Here\", \"Bring in a Course From Canvas\"), with small words such as a, and, of, to and for kept lowercase unless they come first or last. Module titles follow the rule too; learner-facing questions written as part of a course stay as written. The Typography section now spells out the rule. If you copied heading text from these screens, re-copy it; nothing else to update."
+      ]
+    },
+    {
+      "version": "0.1.7",
+      "date": "2026-12-10",
+      "notes": [
+        "On the Prospect Portal's Courses screen, courses with a photo now appear at the top of the list instead of the bottom. Nothing to update."
+      ]
+    },
+    {
+      "version": "0.1.6",
+      "date": "2026-12-09",
+      "notes": [
+        "The Prospect Portal no longer shows credits anywhere. Course authors still set a course's credits in Laika's course settings. Nothing to update."
+      ]
+    },
+    {
+      "version": "0.1.5",
+      "date": "2026-12-09",
+      "notes": [
+        "Three more courses are published from Laika to the Prospect Portal: Health Literacy and Promotion for Leaders, Ecological, Sustainable, and Ethical Tourism, and Renewable Energy: Science, Technology, and Management.",
+        "Every Portal course now says whether it's locked or unlocked, and course wording no longer says \"free\". Renewable Energy is locked until Ecoliteracy is finished. Nothing to update."
+      ]
+    },
+    {
+      "version": "0.1.4",
+      "date": "2026-12-09",
+      "notes": [
+        "EVPC 100 Ecoliteracy is now published from Laika to the Prospect Portal as a free, full five-week course. Prospect Portal shows it in Courses with its own course page and player (new screens U6 and U7), and Laika's Publish screen links to it there. Nothing to update."
+      ]
+    },
+    {
+      "version": "0.1.3",
+      "date": "2026-12-09",
+      "notes": [
+        "Laika's learner screens now show EVPC 100's own photos: the course image on its card and course page, and a photo for each week. Nothing to update."
+      ]
+    },
+    {
+      "version": "0.1.2",
+      "date": "2026-12-09",
+      "notes": [
+        "Laika screens now use a real course as their example: EVPC 100 Ecoliteracy, brought in from Canvas, in place of the made-up geology course. Bring in from Canvas shows what came across. Nothing to update."
+      ]
+    },
+    {
+      "version": "0.1.1",
+      "date": "2026-12-08",
+      "notes": [
+        "Screens now come first on this page, right under the introduction.",
+        "Designed screens open with design notes hidden, so the screens read as the product would. Use the Design notes button to show them. Nothing to update."
+      ]
+    },
+    {
+      "version": "0.1.0",
+      "date": "2026-12-02",
+      "notes": [
+        "First release. Unity's palette, type, logos and status colors at the core, with an electric-lime accent for links, focus, progress, tags and highlights, and Unity gold for primary buttons.",
+        "Dark is the default; a light theme is available."
+      ]
+    }
+  ],
+  "enhance": {
+    "icons": [
+      {
+        "selector": ".bnav button",
+        "match": "exact",
+        "into": "i",
+        "map": {
+          "Home": "house",
+          "Courses": "book-open",
+          "Programs": "target",
+          "Careers": "briefcase",
+          "Skill Tree": "git-branch",
+          "The Lab": "flask-conical"
+        }
+      },
+      {
+        "selector": ".p-body h3",
+        "match": "startsWith",
+        "class": "title-icon",
+        "map": {
+          "Courses": "book-open",
+          "Programs": "target",
+          "Your Program": "target",
+          "Career Pathways": "briefcase",
+          "Careers": "briefcase",
+          "Your Career": "briefcase",
+          "The Lab": "flask-conical",
+          "Skill Tree": "git-branch",
+          "Leaderboard": "trophy",
+          "Notifications": "bell",
+          "Settings": "settings",
+          "Account": "user",
+          "Skills and Growth": "sprout",
+          "Résumé and Documents": "file-text",
+          "Levels": "layers"
+        }
+      },
+      {
+        "selector": ".p-body .panel-h h4",
+        "match": "startsWith",
+        "class": "title-icon",
+        "map": {
+          "Your Career Pathways": "briefcase",
+          "Your Progress": "trending-up",
+          "Unity Near You": "map-pin",
+          "Your Badges": "award",
+          "Your Files": "folder",
+          "Your Recommended Course": "book-open"
+        }
+      }
+    ],
+    "photoCards": {
+      "selector": ".panel",
+      "labels": [
+        "Career photo",
+        "Program photo"
+      ]
+    },
+    "images": {
+      "evpc-100-course": "assets/evpc-100-course.jpg",
+      "evpc-week-1": "assets/evpc-100-week-1.jpg",
+      "evpc-week-2": "assets/evpc-100-week-2.jpg",
+      "evpc-week-3": "assets/evpc-100-week-3.jpg",
+      "evpc-week-4": "assets/evpc-100-week-4.jpg",
+      "evpc-week-5": "assets/evpc-100-week-5.jpg",
+      "evhw-205-course": "assets/evhw-205-course.jpg",
+      "tour-201-course": "assets/tour-201-course.jpg",
+      "rnrg-201-course": "assets/rnrg-201-course.jpg"
+    }
+  }
+}
