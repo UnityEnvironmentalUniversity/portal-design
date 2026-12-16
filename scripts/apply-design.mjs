@@ -80,6 +80,8 @@ html = html.slice(0, anchor) + layer + html.slice(anchor);
 
 // Page metadata, audience, and a pointer back to the docs + original wireframe
 html = html.replace(/<html([^>]*)>/i, (m, a) => `<html${a.replace(/\s*data-audience="[^"]*"/, "")} lang="en" data-audience="${audience || ""}"${logo ? " data-has-logo" : ""}>`);
+// Wireframes carry their own "UX" favicon; designed screens use the org's logomark instead.
+html = html.replace(/\s*<link\s+rel="icon"[^>]*>/gi, "");
 if (mark) html = html.replace(/<head>/i, `<head><link rel="icon" href="${mark}">`);
 if (!/name="robots"/.test(html)) html = html.replace(/<head>/i, '<head><meta name="robots" content="noindex,nofollow">');
 html = html.replace(/<title>([^<]*)<\/title>/i, (m, t) => `<title>${t.replace(/\s*Wireframes?\s*$/i, "")} · ${org.name}</title>`);
