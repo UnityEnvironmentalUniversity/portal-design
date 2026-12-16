@@ -1,7 +1,7 @@
 # Design systems
 
 Design systems for several organizations, published with GitHub Pages at
-`https://msjessiemeghan.github.io/designsystem/`.
+`https://unityenvironmentaluniversity.github.io/portal-design/`.
 
 Each org has its own page (an unlisted link) with logos, foundations, components with copy-ready
 HTML, designed screens, downloads, accessibility checks and a changelog. The site root lists nothing.
@@ -47,7 +47,7 @@ add records, and only accounts listed in its `ux_admins` table can read them.
 
 - Share a screen set with `?p=<code>` (one code per person or group) so sessions are named;
   add `&test=1` to show the task list. `?notrack` turns recording off.
-- Dashboards: `https://msjessiemeghan.github.io/designsystem/research/` (password-protected). One per screen set: screens, paths, click map, feedback, tasks, and people and links.
+- Dashboards: `https://unityenvironmentaluniversity.github.io/portal-design/research/` (password-protected). One per screen set: screens, paths, click map, feedback, tasks, and people and links.
 - Code: `core/research/` (`track.js` in the screens, `dashboard.js` for the dashboards,
   `config.js` with the project URL and its public key).
 

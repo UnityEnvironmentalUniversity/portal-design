@@ -1,6 +1,6 @@
 # Design systems repo
 
-Multi-org design systems published with GitHub Pages at `https://msjessiemeghan.github.io/designsystem/`.
+Multi-org design systems published with GitHub Pages at `https://unityenvironmentaluniversity.github.io/portal-design/`.
 The repo owner is the only person who edits it, through Claude Code. Each org's designers and
 developers only read the published pages: they copy markup and values, link the hosted CSS, or
 download the zip. There is no Figma round-trip: **the token files in this repo are the source of truth.**
@@ -142,7 +142,7 @@ states the rule for each org's teams.
 When starting a new wireframe in Claude, use this prompt so it converts cleanly:
 
 > Build this wireframe as a single HTML file using the wireframe kit at
-> https://msjessiemeghan.github.io/designsystem/core/wireframe-kit.css. Use only the kit's class
+> https://unityenvironmentaluniversity.github.io/portal-design/core/wireframe-kit.css. Use only the kit's class
 > names for components (btn, btn--pri, btn--link, field, callout info|good|warn|stop,
 > chip you|us|done|no, panel / panel-h / panel-b, ccard, sbox, kv, stat, steps / step,
 > hsteps / hs, details.more, opt, ackl, drop, file, dbox, pop, p-head / p-nav, icob, switcher,

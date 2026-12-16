@@ -2,7 +2,7 @@
    The org's index.html only needs <div id="app"></div> and these scripts. */
 (function () {
   "use strict";
-  var BASE = "https://msjessiemeghan.github.io/designsystem/";
+  var BASE = "https://unityenvironmentaluniversity.github.io/portal-design/";
   var app = document.getElementById("app");
   var esc = function (s) { return String(s).replace(/&/g, "&amp;").replace(/</g, "&lt;").replace(/>/g, "&gt;").replace(/"/g, "&quot;"); };
   var store = { get: function (k) { try { return localStorage.getItem(k); } catch (e) { return null; } },
