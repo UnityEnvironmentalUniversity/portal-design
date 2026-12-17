@@ -37,7 +37,7 @@
       "wireframe": "screens/applicant-to-student-wireframe.html",
       "count": 42,
       "audience": "applicant-student",
-      "updated": "2026-12-15",
+      "updated": "2026-12-17",
       "summary": "From the submitted application (including picking a new start term when the first one passes) to the Student Portal reveal: confirming your place (identity verification, transfer credits), Items for Success, commitment and registration, returning students, the Enrollment Records staff queue, and the developer build map."
     },
     {
@@ -46,7 +46,7 @@
       "wireframe": "screens/financial-aid-wireframe.html",
       "count": 48,
       "audience": "applicant-student",
-      "updated": "2026-12-15",
+      "updated": "2026-12-17",
       "summary": "The applicant aid journey, funding sources (private loans, VA, Military TA), verification flags, the Student Portal aid screen, billing and payment plans, three appeal flows (dependency override, income change, higher costs), and the developer build map."
     },
     {
@@ -55,7 +55,7 @@
       "wireframe": "screens/student-portal-wireframe.html",
       "count": 31,
       "audience": "applicant-student",
-      "updated": "2026-12-15",
+      "updated": "2026-12-17",
       "summary": "Home (with a refund tracker and Commencement), Degree Progress (choosing courses, stop-outs and leaving a term, academic standing, registration holds, pace, and a what-if for changing major), Transfer Evaluation (with a check of the courses Una read), Student Support (ADA, withdrawing, and the Official Grievance Form) and Bachelor's to graduate flows, plus the developer build map."
     }
   ],
